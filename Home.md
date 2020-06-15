@@ -1,16 +1,16 @@
-command flow
-$ git init
-$ vim a.txt
-$ git add a.txt
-$ git commit -m "it's main version"
-$ git remote add origin https://github.com/parkgoon/test_gitflow.git
-$ git push -u origin master
-$ git checkout -b release
-$ vim b.txt
-$ git add b.txt
-$ git commit -m "it's branch version"
-$ git push origin release
-$ git branch --set-upstream-to origin/release
-$ git remote -v
-$ git branch
+command flow <br>
+$ git init <br>
+$ vim a.txt<br>
+$ git add a.txt<br>
+$ git commit -m "it's main version"<br>
+$ git remote add origin https://github.com/parkgoon/test_gitflow.git<br>
+$ git push -u origin master<br>
+$ git checkout -b release<br>
+$ vim b.txt<br>
+$ git add b.txt<br>
+$ git commit -m "it's branch version"<br>
+$ git push origin release<br>
+$ git branch --set-upstream-to origin/release<br>
+$ git remote -v<br>
+$ git branch<br>
 
